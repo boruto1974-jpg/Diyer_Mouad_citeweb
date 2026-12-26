@@ -1,0 +1,105 @@
+html {
+    --accent-color: rgb(41, 128, 185); /* Bleu principal */
+}
+
+body {
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: sans-serif;
+    line-height: 1.5;
+    padding: 0 1em;
+    background-color: rgb(240, 244, 248); /* Fond gris très clair */
+}
+
+h1 {
+    text-align: center;
+    color: var(--accent-color);
+    font-family: sans-serif;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+nav li {
+    display: inline;
+}
+
+nav a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.3em 1em;
+    border: 2px solid var(--accent-color);
+    border-top-left-radius: 0.5em;
+    border-top-right-radius: 0.5em;
+    opacity: 0.7;
+    display: inline-block;
+    margin-bottom: -2px;
+    background-color: rgb(222, 230, 238); /* Fond des onglets inactifs */
+}
+
+nav a.current,
+nav a:hover {
+    opacity: 1;
+}
+
+nav a.current {
+    background-color: rgb(255, 255, 255); /* Fond blanc pour l'onglet actif */
+    border-bottom-color: rgb(255, 255, 255);
+}
+
+main {
+    border: 2px solid var(--accent-color);
+    border-radius: 0.5em;
+    padding: 1.5em;
+    background-color: rgba(255, 255, 255, 0.88); /* Blanc légèrement transparent */
+}
+
+main h2 {
+    margin: 0;
+    border-bottom: 2px dotted var(--accent-color);
+}
+
+main a {
+    color: var(--accent-color);
+}
+
+footer p {
+    text-align: center;
+    color: rgb(128, 128, 128); /* Gris neutre pour le texte du footer */
+    font-size: 0.85em;
+}
+
+/* Photos de fond : une classe par page sur la balise body */
+body {
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+body.index,
+body.cv {
+    background-image: url("photo2.jpg");
+    background-position: center 30%;
+}
+
+body.projets,
+body.liens {
+    background-image: url("photo1.jpg");
+    background-position: center 15%;
+}
+
+/* Fond clair derrière le titre et le pied de page pour rester lisible */
+h1,
+footer p {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 0.5em;
+}
+
+footer p {
+    color: rgb(80, 80, 80);
+    padding: 0.5em;
+}
